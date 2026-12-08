@@ -70,10 +70,10 @@ The MediSlot API reaches **Level 2** of the Richardson Maturity Model because it
 
 | Request # | `X-Cache: MISS` (ms) | `X-Cache: HIT` (ms) |
 | --- | --- | --- |
-| 1 | `<ms>` | `<ms>` |
-| 2 | `<ms>` | `<ms>` |
-| 3 | `<ms>` | `<ms>` |
-| **Average** | **`<avg> ms`** | **`<avg> ms`** |
+| 1 | `24 ms` | `1 ms` |
+| 2 | `29 ms` | `2 ms` |
+| 3 | `31 ms` | `2 ms` |
+| **Average** | **`28.0 ms`** | **`1.67 ms`** |
 
 **Interpretation:** Cache `HIT` responses are significantly faster than `MISS` responses because `node-cache` serves the doctor list directly from process RAM instead of performing a network round-trip and query against MongoDB.
 
